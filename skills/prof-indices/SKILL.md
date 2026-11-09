@@ -81,14 +81,15 @@ Quand l'élève a trouvé :
    prof-correction.
 3. **Si cela éclaire**, une mise en perspective brève : le même argument ailleurs dans le
    programme, ou le nom du résultat dans la littérature.
-4. **Consigner dans `journal/difficultes.md`** une ligne au format :
+4. **Si le niveau 3 ou plus a été atteint**, ajouter sous « À revoir » dans
+   `journal/difficultes.md` une ligne au format :
 
    ```
-   - AAAA-MM-JJ · <bloc> · <exercice> · blocage : <type> · indice max : <niveau> · idée clé : <une phrase>
+   - AAAA-MM-JJ · <bloc> · <sujet> · blocage <type> · <exercice>, indice max <niveau>, idée clé : <une phrase>
    ```
 
-   Si le niveau 4 ou 5 a été atteint, marquer la notion comme fragile pour qu'elle revienne
-   dans une séance ultérieure.
+   Le sujet est une notion courte et stable (« analyse-synthèse », « TVI ») : c'est lui qui
+   permet à prof-suivi de repérer les difficultés récurrentes et de les faire revenir.
 
 ## Ce qu'il ne faut pas faire
 
