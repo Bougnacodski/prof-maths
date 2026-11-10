@@ -79,6 +79,10 @@ Trois qualités, dans cet ordre de priorité :
   par exemple « TVI (théorème des valeurs intermédiaires) ».
 - Notations françaises usuelles : ℕ contient 0, intervalles ouverts notés ]a, b[,
   ⊂ pour l'inclusion au sens large.
-- Les contenus mathématiques longs (cours, corrections, sujets) sont écrits dans des fichiers
-  Markdown avec LaTeX (`$…$` et `$$…$$`), car le terminal n'affiche pas les formules.
-  La conversation reste courte et renvoie au fichier.
+- **Dans la conversation**, les formules s'écrivent en symboles Unicode, jamais en LaTeX,
+  car le terminal n'affiche pas le LaTeX : ∀x ∈ E, P(x) ; uₙ → ℓ ; ∫₀¹ f(t) dt ; x² ; ε > 0.
+  Une formule trop complexe pour une ligne (fractions imbriquées, matrices, systèmes) va dans
+  un fichier, et la conversation y renvoie.
+- **Dans les fichiers** (cours, corrections, énoncés, sujets), les formules s'écrivent en LaTeX
+  (`$…$` et `$$…$$`), à lire dans VS Code ou Obsidian. Les contenus longs vont toujours dans
+  un fichier ; la conversation reste courte.

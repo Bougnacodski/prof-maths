@@ -1,5 +1,10 @@
 # Historique
 
+## 0.2 — 2026-11-10
+
+- `PROFESSEUR.md` : formules en symboles Unicode dans la conversation (le terminal n'affiche
+  pas le LaTeX) ; LaTeX réservé aux fichiers.
+
 ## 0.1 — 2026-11-09
 
 - Personnalité du professeur (`PROFESSEUR.md`).
